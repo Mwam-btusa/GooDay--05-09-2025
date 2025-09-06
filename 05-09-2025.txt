@@ -1,0 +1,18 @@
+05-09-2025
+
+--tunell no comando
+
+npx expo --tunnel 
+
+usado quando o celular não esta na mesma rede que o not
+
+
+tipe script--tsx
+
+variável declarada se mantem --
+
+o index que esta prevalecendo é o tabs/index.tsx
+
+seria necessário converter ele pra fazer a conversão do 
+arquivo..
+
